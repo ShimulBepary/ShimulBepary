@@ -14,10 +14,11 @@ I'm interested in understanding how technology works, solving problems, and buil
 - Computer Science Fundamentals
 - Mathematics for Computing
 - Git & GitHub
-
+- Visual
 ### 🔍 Areas of Interest
 
 - Artificial Intelligence & Machine Learning
+- Creative Designs
 - Data Science
 - Cybersecurity
 - Software Development
